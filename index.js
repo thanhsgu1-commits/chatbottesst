@@ -43,7 +43,7 @@ function initCozeWebChat() {
         expressionText: 'Powered by ... Nhóm high',
       },
       chatBot: {
-        title: 'Trợ lý thư viện',
+        title: 'Trợ lý ảo thư viện',
         uploadable: false,
         width: 390,
       },
